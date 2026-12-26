@@ -1,0 +1,9 @@
+{
+  "name": "universal-seo-skill",
+  "description": "Free, agent-agnostic SEO, AEO, and GEO audit suite for Antigravity, Gemini, Claude, Codex, Cursor, and free AI chat tools. 21 sub-skills, 15 specialist agents, 46 Python scripts, and copy-paste SEO/AEO/GEO prompts.",
+  "suggestedPrompts": [
+    "Run a full SEO, AEO, and GEO audit on https://example.com and give me a prioritized action plan",
+    "Check my site's AI search readiness (GEO/AEO): llms.txt, citability, schema, and AI crawler access",
+    "Audit Core Web Vitals (LCP, INP, CLS), technical SEO, and structured data for this project"
+  ]
+}

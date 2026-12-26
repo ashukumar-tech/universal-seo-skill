@@ -1,0 +1,37 @@
+# Universal SEO Skill — Full Context Snapshot (llms-full.txt)
+
+Repository: https://github.com/ashukumar-tech/universal-seo-skill
+License: MIT
+Upstream Inspiration: https://github.com/AgriciDaniel/claude-seo (36,972 stars, 4,847 forks, MIT)
+
+## What Is Universal SEO Skill?
+Universal SEO Skill is a free, open-source, agent-agnostic SEO, AEO (Answer Engine Optimization), and GEO (Generative Engine Optimization) suite. It adapts the proven workflows of `claude-seo` (which targets Claude Code specifically) so they work across:
+- Google Antigravity (native plugin via `plugin.json`)
+- Gemini CLI / Gemini Gems / Gemini Web
+- Claude Code & Claude Web Projects
+- OpenAI Codex & ChatGPT Free / Custom GPTs
+- Cursor, Windsurf, Cline
+- Perplexity & DeepSeek
+
+## Included Modules
+- 21 sub-skills in `skills/`: `seo`, `seo-audit`, `seo-page`, `seo-technical`, `seo-content`, `seo-content-brief`, `seo-schema`, `seo-sitemap`, `seo-images`, `seo-geo`, `seo-agentic`, `seo-cluster`, `seo-sxo`, `seo-local`, `seo-ecommerce`, `seo-hreflang`, `seo-programmatic`, `seo-competitor-pages`, `seo-backlinks`, `seo-drift`, `seo-plan`
+- 15 model-agnostic specialist agents in `agents/`
+- 46 deterministic Python scripts in `scripts/` (run via `python scripts/seo_cli.py run <script.py>`)
+- 17 reference guides in `references/`
+- Ready-to-use copy-paste prompts in `prompts/seo-aeo-geo-prompts.md`
+
+## Core Scoring Model (0-100)
+- Content Quality & E-E-A-T: 23%
+- Technical SEO: 22%
+- On-Page SEO: 20%
+- Schema / Structured Data: 10%
+- Performance (Core Web Vitals — LCP, INP, CLS; never FID): 10%
+- AI Search Readiness (GEO + AEO): 10%
+- Images: 5%
+
+## Key Quality Gates
+1. Use INP (<= 200ms), never deprecated FID.
+2. Never recommend HowTo schema rich results (deprecated Sept 2023).
+3. FAQPage rich results retired by Google for all sites on May 7, 2026 — flag existing FAQPage as Info, do not recommend removal, do not add new FAQPage strictly for Google SERP rich results; use QAPage for genuine user Q&A.
+4. Warn at 30+ location/template pages (60%+ unique content); hard stop at 50+.
+5. Never hallucinate metrics (volume, KD, backlinks, DR, PageSpeed, GSC clicks).

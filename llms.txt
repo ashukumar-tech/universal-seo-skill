@@ -1,0 +1,14 @@
+# Universal SEO Skill
+
+> Free, open-source, agent-agnostic SEO, AEO (Answer Engine Optimization), and GEO (Generative Engine Optimization) audit suite with 21 sub-skills, 15 specialist agents, 46 Python scripts, and ready-to-paste prompts for ANY AI agent or free AI chat tool.
+
+Inspired by `AgriciDaniel/claude-seo` (36,972 stars, MIT license), which is built specifically for Claude Code — `universal-seo-skill` removes Claude-only lock-in so it works natively in Google Antigravity, Gemini, Claude Code, OpenAI Codex, Cursor, Windsurf, ChatGPT, Perplexity, and DeepSeek.
+
+## Core Entry Points
+- [SKILL.md](SKILL.md): Main progressive-disclosure router for all AI agents
+- [AGENTS.md](AGENTS.md): Universal multi-agent working agreement
+- [rules/AGENTS.md](rules/AGENTS.md): Always-on SEO/AEO/GEO quality gates (INP, schema deprecations, scoring weights)
+- [prompts/seo-aeo-geo-prompts.md](prompts/seo-aeo-geo-prompts.md): Copy-paste SEO, AEO, and GEO prompts for free browser AI tools
+- [plugin.json](plugin.json): Native Google Antigravity plugin manifest
+- [CREDITS.md](CREDITS.md): Full MIT attribution and changes from upstream `claude-seo`
+- [llms-full.txt](llms-full.txt): Single-file context snapshot for AI ingestion
