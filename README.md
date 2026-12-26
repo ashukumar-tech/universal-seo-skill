@@ -1,12 +1,20 @@
-# Universal SEO Skill (SEO + AEO + GEO for Every AI)
+<p align="center">
+  <img src="assets/banner.svg" alt="Universal SEO Skill — Open-source SEO, AEO, and GEO audit suite for every AI agent and free AI chat tool" width="100%" />
+</p>
 
-> **Free, open-source, agent-agnostic SEO, AEO (Answer Engine Optimization), and GEO (Generative Engine Optimization) audit suite** — powered by **21 sub-skills**, **15 specialist agents**, **46 deterministic Python scripts**, and **copy-paste prompts** that work across **Google Antigravity, Gemini, Claude Code, Codex, Cursor, Windsurf, ChatGPT, Perplexity, and DeepSeek**.
+<h1 align="center">Universal SEO Skill (SEO + AEO + GEO for Every AI)</h1>
 
 <p align="center">
+  <b>Free, open-source, agent-agnostic SEO, AEO (Answer Engine Optimization), and GEO (Generative Engine Optimization) audit suite</b><br />
+  21 sub-skills • 15 specialist agents • 45 Python scripts • Copy-paste prompts for <b>Antigravity, Gemini, Claude, Codex, Cursor, ChatGPT &amp; Perplexity</b>.
+</p>
+
+<p align="center">
+  <a href="https://github.com/ashukumar-tech/universal-seo-skill/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ashukumar-tech/universal-seo-skill/ci.yml?branch=main&style=for-the-badge&label=CI" alt="CI Status" /></a>
+  <a href="https://github.com/ashukumar-tech/universal-seo-skill/releases/latest"><img src="https://img.shields.io/github/v/release/ashukumar-tech/universal-seo-skill?style=for-the-badge&color=22C55E" alt="Latest Release" /></a>
   <a href="https://github.com/ashukumar-tech/universal-seo-skill/stargazers"><img src="https://img.shields.io/github/stars/ashukumar-tech/universal-seo-skill?style=for-the-badge&color=EF4444" alt="GitHub Stars" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License" /></a>
-  <a href="SKILL.md"><img src="https://img.shields.io/badge/Format-SKILL.md%20%2B%20AGENTS.md-111827?style=for-the-badge" alt="Agent Skill Format" /></a>
-  <a href="llms.txt"><img src="https://img.shields.io/badge/GEO-llms.txt%20Ready-22C55E?style=for-the-badge" alt="llms.txt Ready" /></a>
+  <a href="llms.txt"><img src="https://img.shields.io/badge/GEO-llms.txt%20Ready-8B5CF6?style=for-the-badge" alt="llms.txt Ready" /></a>
 </p>
 
 ---
@@ -81,10 +89,36 @@ python scripts/seo_cli.py --list
 
 ---
 
+## Sample Audit Output
+
+```markdown
+## Weighted SEO + AEO + GEO Score: 74 / 100
+
+| Category | Weight | Score | Status |
+| --- | --- | --- | --- |
+| Content Quality (E-E-A-T) | 23% | 78 | Good |
+| Technical SEO | 22% | 82 | Strong |
+| On-Page SEO | 20% | 70 | Needs Work |
+| Schema / Structured Data | 10% | 55 | Critical Gap |
+| Performance (LCP, INP, CLS) | 10% | 72 | Lab Estimate |
+| AI Search Readiness (GEO/AEO) | 10% | 62 | Missing llms.txt |
+| Images | 5% | 80 | Good |
+
+### Top Quick Win (High Impact, Low Effort)
+- Issue: Homepage `Organization` JSON-LD is missing `sameAs` links to GitHub, LinkedIn, and docs.
+- Fix: Add verified `sameAs` URLs matching visible footer links.
+- Verify: Validate with Google Rich Results Test & Schema Markup Validator.
+- 30-Day Leading Indicator: Brand entity consistency across AI search citations.
+```
+
+---
+
 ## Repository Structure
 
 ```text
 universal-seo-skill/
+├── assets/banner.svg              # Repo hero banner
+├── .github/workflows/ci.yml       # Automated syntax & CLI checks
 ├── plugin.json                    # Native Google Antigravity plugin manifest
 ├── SKILL.md                       # Lightweight universal router
 ├── AGENTS.md                      # Multi-agent working agreement
@@ -93,20 +127,36 @@ universal-seo-skill/
 ├── adapters/                      # Setup guides for Antigravity, Gemini, Claude, Cursor, Codex, Web AI
 ├── skills/                        # 21 modular sub-skills (progressive disclosure)
 ├── agents/                        # 15 model-agnostic specialist agent prompts
-├── scripts/                       # 46 deterministic Python scripts + seo_cli.py
+├── scripts/                       # 45 runnable Python scripts + seo_cli.py
 ├── references/                    # 17 reference guides (CWV, E-E-A-T, schema, local, GEO)
 ├── data/                          # Primary-source SEO update ledger
 ├── llms.txt & llms-full.txt       # GEO/AEO-ready repo summaries
+├── CHANGELOG.md                   # Release history
+├── CONTRIBUTING.md                # Contribution guidelines
 ├── CREDITS.md                     # Attribution to AgriciDaniel/claude-seo (MIT)
 └── LICENSE                        # MIT License
 ```
 
 ---
 
-## Credits
+## FAQ
 
-Inspired by and adapted from [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) (36,972 stars, 4,847 forks, MIT License). See [`CREDITS.md`](CREDITS.md) for full attribution and a breakdown of universal adaptations.
+### What is Universal SEO Skill?
+Universal SEO Skill is a free, open-source, MIT-licensed SEO, AEO (Answer Engine Optimization), and GEO (Generative Engine Optimization) audit suite that works across any AI coding agent or free browser AI chat — not just Claude Code.
 
-## License
+### Do I need paid API keys or a Claude subscription?
+No. Core audits, scripts, and the copy-paste prompt library work with zero paid API keys in free AI tools like Gemini, ChatGPT, Perplexity, DeepSeek, or Claude.
 
-MIT — free to use, modify, and share.
+### How is it different from `claude-seo`?
+`AgriciDaniel/claude-seo` (36,972+ stars, MIT) is designed specifically for Claude Code. Universal SEO Skill removes Claude-only plugin paths, hardcoded model names, and promo footers, and adds native Antigravity packaging, multi-agent adapters, `llms.txt`, and ready-to-paste SEO/AEO/GEO prompts for free AI chat users.
+
+### Does it cover modern AI search (GEO & AEO)?
+Yes. It checks direct-answer formatting (AEO), entity clarity, quotable statements, AI crawler rules (`GPTBot`, `PerplexityBot`, `ClaudeBot`, `Google-Extended`), `llms.txt`, and WebMCP / agent readiness.
+
+---
+
+## Credits & License
+
+Inspired by and adapted from [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) (36,972 stars, 4,847 forks, MIT License). See [`CREDITS.md`](CREDITS.md) for full attribution.
+
+Licensed under the **MIT License** — free to use, modify, and share.
