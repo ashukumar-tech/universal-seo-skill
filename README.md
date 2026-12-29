@@ -160,3 +160,14 @@ Yes. It checks direct-answer formatting (AEO), entity clarity, quotable statemen
 Inspired by and adapted from [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) (36,972 stars, 4,847 forks, MIT License). See [`CREDITS.md`](CREDITS.md) for full attribution.
 
 Licensed under the **MIT License** — free to use, modify, and share.
+
+---
+
+<p align="center">
+  Built by <strong><a href="https://github.com/ashukumar-tech">Ashu Kumar</a></strong> • <a href="https://arnzo.com">ARNZO™</a><br />
+  Part of the ARNZO Open-Source Agent Skills Suite:
+  <a href="https://github.com/ashukumar-tech/universal-video-skill">universal-video-skill</a> •
+  <a href="https://github.com/ashukumar-tech/universal-horror-reel-skill">universal-horror-reel-skill</a> •
+  <a href="https://github.com/ashukumar-tech/universal-game-skill">universal-game-skill</a> •
+  <a href="https://github.com/ashukumar-tech/antigravity-unlimited-kit">antigravity-unlimited-kit</a>
+</p>
