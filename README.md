@@ -169,5 +169,6 @@ Licensed under the **MIT License** — free to use, modify, and share.
   <a href="https://github.com/ashukumar-tech/universal-video-skill">universal-video-skill</a> •
   <a href="https://github.com/ashukumar-tech/universal-horror-reel-skill">universal-horror-reel-skill</a> •
   <a href="https://github.com/ashukumar-tech/universal-game-skill">universal-game-skill</a> •
-  <a href="https://github.com/ashukumar-tech/antigravity-unlimited-kit">antigravity-unlimited-kit</a>
+  <a href="https://github.com/ashukumar-tech/antigravity-unlimited-kit">antigravity-unlimited-kit</a> •
+  <a href="https://github.com/ashukumar-tech/premium-site-audit-skill">premium-site-audit-skill</a>
 </p>
